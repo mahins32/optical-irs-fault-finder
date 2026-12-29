@@ -1,0 +1,6 @@
+link,minutes,scintillation,deepest_fade_db,noise,noise_low,noise_high
+chamber fan,8.987,0.001259,1.7,0.002064,0.001626,0.003343
+42 m,60,0.002021,7.31,0.001505,0.001226,0.002123
+chamber heat,20.48,0.4323,52.18,0.07537,0.03786,0.122
+chamber mixed A,12.96,0.6834,46.82,0.02276,0.003396,0.1485
+chamber mixed B,8.007,0.4401,42.75,0.004899,0.002469,0.1314

@@ -1,0 +1,78 @@
+{
+ "parameters": 30577,
+ "maps": 384000,
+ "log": [
+  {
+   "step": 500,
+   "validation": 0.08165127038955688,
+   "independent_prior": 0.07964248955249786,
+   "seconds": 50
+  },
+  {
+   "step": 1000,
+   "validation": 0.05586432293057442,
+   "independent_prior": 0.07964248955249786,
+   "seconds": 93
+  },
+  {
+   "step": 1500,
+   "validation": 0.04859522357583046,
+   "independent_prior": 0.07964248955249786,
+   "seconds": 165
+  },
+  {
+   "step": 2000,
+   "validation": 0.046090345829725266,
+   "independent_prior": 0.07964248955249786,
+   "seconds": 210
+  },
+  {
+   "step": 2500,
+   "validation": 0.0449700690805912,
+   "independent_prior": 0.07964248955249786,
+   "seconds": 255
+  },
+  {
+   "step": 3000,
+   "validation": 0.04435837268829346,
+   "independent_prior": 0.07964248955249786,
+   "seconds": 301
+  },
+  {
+   "step": 3500,
+   "validation": 0.043991878628730774,
+   "independent_prior": 0.07964248955249786,
+   "seconds": 350
+  },
+  {
+   "step": 4000,
+   "validation": 0.0437634214758873,
+   "independent_prior": 0.07964248955249786,
+   "seconds": 399
+  },
+  {
+   "step": 4500,
+   "validation": 0.04362194985151291,
+   "independent_prior": 0.07964248955249786,
+   "seconds": 448
+  },
+  {
+   "step": 5000,
+   "validation": 0.04346141591668129,
+   "independent_prior": 0.07964248955249786,
+   "seconds": 493
+  },
+  {
+   "step": 5500,
+   "validation": 0.04335343837738037,
+   "independent_prior": 0.07964248955249786,
+   "seconds": 538
+  },
+  {
+   "step": 6000,
+   "validation": 0.04327988624572754,
+   "independent_prior": 0.07964248955249786,
+   "seconds": 586
+  }
+ ]
+}

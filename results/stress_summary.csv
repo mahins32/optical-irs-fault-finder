@@ -1,0 +1,317 @@
+test,case,link,method,tests,found_share,false,perfect,loss_db,runs
+air,0.5,42 m,network,500,0.997,0.0833,0.875,0.4998,24
+air,0.5,42 m,network,1000,1.0,0.0,1.0,0.4986,24
+air,0.5,42 m,network,2000,1.0,0.0,1.0,0.4981,24
+air,0.5,42 m,network,4000,1.0,0.0,1.0,0.4979,24
+air,0.5,42 m,network,8000,1.0,0.0,1.0,0.4981,24
+air,0.5,42 m,network,16000,1.0,0.0,1.0,0.4983,24
+air,0.5,42 m,independent,500,0.997,0.0833,0.875,0.4998,24
+air,0.5,42 m,independent,1000,1.0,0.0,1.0,0.4986,24
+air,0.5,42 m,independent,2000,1.0,0.0,1.0,0.4981,24
+air,0.5,42 m,independent,4000,1.0,0.0,1.0,0.4979,24
+air,0.5,42 m,independent,8000,1.0,0.0,1.0,0.4981,24
+air,0.5,42 m,independent,16000,1.0,0.0,1.0,0.4983,24
+air,1.0,42 m,network,500,0.9819,0.75,0.6667,0.4998,24
+air,1.0,42 m,network,1000,1.0,0.0,1.0,0.4986,24
+air,1.0,42 m,network,2000,1.0,0.0,1.0,0.4981,24
+air,1.0,42 m,network,4000,1.0,0.0,1.0,0.4979,24
+air,1.0,42 m,network,8000,1.0,0.0,1.0,0.4981,24
+air,1.0,42 m,network,16000,1.0,0.0,1.0,0.4983,24
+air,1.0,42 m,independent,500,0.9789,1.75,0.25,0.4998,24
+air,1.0,42 m,independent,1000,1.0,0.0,1.0,0.4986,24
+air,1.0,42 m,independent,2000,1.0,0.0,1.0,0.4981,24
+air,1.0,42 m,independent,4000,1.0,0.0,1.0,0.4979,24
+air,1.0,42 m,independent,8000,1.0,0.0,1.0,0.4981,24
+air,1.0,42 m,independent,16000,1.0,0.0,1.0,0.4983,24
+air,2.0,42 m,network,500,0.864,5.4167,0.2917,0.4998,24
+air,2.0,42 m,network,1000,0.9668,1.6667,0.5,0.4986,24
+air,2.0,42 m,network,2000,1.0,0.6667,0.5833,0.4981,24
+air,2.0,42 m,network,4000,1.0,0.3333,0.75,0.4979,24
+air,2.0,42 m,network,8000,1.0,0.2917,0.7917,0.4981,24
+air,2.0,42 m,network,16000,1.0,0.125,0.875,0.4983,24
+air,2.0,42 m,independent,500,0.5378,5.9583,0.0,0.4998,24
+air,2.0,42 m,independent,1000,0.8369,2.7917,0.0,0.4986,24
+air,2.0,42 m,independent,2000,0.9879,1.25,0.2917,0.4981,24
+air,2.0,42 m,independent,4000,1.0,0.75,0.4583,0.4979,24
+air,2.0,42 m,independent,8000,1.0,0.5,0.625,0.4981,24
+air,2.0,42 m,independent,16000,1.0,0.1667,0.8333,0.4983,24
+count,0.0,chamber heat,network,500,0.0,4.0,0.5833,0.4987,24
+count,0.0,chamber heat,network,1000,0.0,0.3333,0.7917,0.4986,24
+count,0.0,chamber heat,network,2000,0.0,0.4167,0.7917,0.4985,24
+count,0.0,chamber heat,network,4000,0.0,0.0,1.0,0.4987,24
+count,0.0,chamber heat,network,8000,0.0,0.0,1.0,0.4983,24
+count,0.0,chamber heat,network,16000,0.0,0.0,1.0,0.498,24
+count,0.0,chamber heat,independent,500,0.0,4.1667,0.4583,0.4987,24
+count,0.0,chamber heat,independent,1000,0.0,0.9167,0.625,0.4986,24
+count,0.0,chamber heat,independent,2000,0.0,1.0417,0.4167,0.4985,24
+count,0.0,chamber heat,independent,4000,0.0,0.2083,0.7917,0.4987,24
+count,0.0,chamber heat,independent,8000,0.0,0.0,1.0,0.4983,24
+count,0.0,chamber heat,independent,16000,0.0,0.0,1.0,0.498,24
+count,0.1,chamber heat,network,500,0.6299,9.75,0.1667,0.4982,24
+count,0.1,chamber heat,network,1000,0.8478,2.0,0.4167,0.4992,24
+count,0.1,chamber heat,network,2000,0.9507,0.2917,0.8333,0.499,24
+count,0.1,chamber heat,network,4000,0.9881,0.0417,0.9167,0.4985,24
+count,0.1,chamber heat,network,8000,1.0,0.0,1.0,0.4979,24
+count,0.1,chamber heat,network,16000,1.0,0.0,1.0,0.4981,24
+count,0.1,chamber heat,independent,500,0.4194,8.9583,0.0417,0.4982,24
+count,0.1,chamber heat,independent,1000,0.5881,3.375,0.1667,0.4992,24
+count,0.1,chamber heat,independent,2000,0.8149,0.75,0.2917,0.499,24
+count,0.1,chamber heat,independent,4000,0.9627,0.0833,0.75,0.4985,24
+count,0.1,chamber heat,independent,8000,1.0,0.0,1.0,0.4979,24
+count,0.1,chamber heat,independent,16000,1.0,0.0,1.0,0.4981,24
+count,0.2,chamber heat,network,500,0.6962,4.3333,0.2917,0.4996,24
+count,0.2,chamber heat,network,1000,0.8536,1.125,0.5,0.4989,24
+count,0.2,chamber heat,network,2000,0.9757,0.0417,0.7083,0.4988,24
+count,0.2,chamber heat,network,4000,0.9983,0.0417,0.875,0.4987,24
+count,0.2,chamber heat,network,8000,1.0,0.0,1.0,0.4983,24
+count,0.2,chamber heat,network,16000,1.0,0.0,1.0,0.4983,24
+count,0.2,chamber heat,independent,500,0.4485,4.0833,0.0,0.4996,24
+count,0.2,chamber heat,independent,1000,0.7297,1.2083,0.25,0.4989,24
+count,0.2,chamber heat,independent,2000,0.9297,0.0417,0.5833,0.4988,24
+count,0.2,chamber heat,independent,4000,0.99,0.0417,0.75,0.4987,24
+count,0.2,chamber heat,independent,8000,1.0,0.0,1.0,0.4983,24
+count,0.2,chamber heat,independent,16000,1.0,0.0,1.0,0.4983,24
+count,0.3,chamber heat,network,500,0.4935,2.8333,0.0,0.4979,24
+count,0.3,chamber heat,network,1000,0.7702,0.875,0.375,0.4979,24
+count,0.3,chamber heat,network,2000,0.9466,0.2083,0.7083,0.4986,24
+count,0.3,chamber heat,network,4000,0.9995,0.0,0.9583,0.4987,24
+count,0.3,chamber heat,network,8000,1.0,0.0,1.0,0.4981,24
+count,0.3,chamber heat,network,16000,1.0,0.0,1.0,0.4981,24
+count,0.3,chamber heat,independent,500,0.2843,3.2917,0.0,0.4979,24
+count,0.3,chamber heat,independent,1000,0.5844,0.9167,0.1667,0.4979,24
+count,0.3,chamber heat,independent,2000,0.8595,0.375,0.3333,0.4986,24
+count,0.3,chamber heat,independent,4000,0.9935,0.0,0.7917,0.4987,24
+count,0.3,chamber heat,independent,8000,1.0,0.0,1.0,0.4981,24
+count,0.3,chamber heat,independent,16000,1.0,0.0,1.0,0.4981,24
+flip,0.05,42 m,network,500,1.0,0.0,1.0,0.4986,24
+flip,0.05,42 m,network,1000,1.0,0.0,1.0,0.4999,24
+flip,0.05,42 m,network,2000,1.0,0.0,1.0,0.4979,24
+flip,0.05,42 m,network,4000,1.0,0.0,1.0,0.498,24
+flip,0.05,42 m,network,8000,1.0,0.0,1.0,0.4979,24
+flip,0.05,42 m,network,16000,1.0,0.0,1.0,0.4978,24
+flip,0.05,42 m,independent,500,0.9971,0.0,0.9583,0.4986,24
+flip,0.05,42 m,independent,1000,1.0,0.0,1.0,0.4999,24
+flip,0.05,42 m,independent,2000,1.0,0.0,1.0,0.4979,24
+flip,0.05,42 m,independent,4000,1.0,0.0,1.0,0.498,24
+flip,0.05,42 m,independent,8000,1.0,0.0,1.0,0.4979,24
+flip,0.05,42 m,independent,16000,1.0,0.0,1.0,0.4978,24
+flip,0.1,42 m,network,500,1.0,0.0,1.0,0.4986,24
+flip,0.1,42 m,network,1000,1.0,0.0,1.0,0.4999,24
+flip,0.1,42 m,network,2000,1.0,0.0,1.0,0.4979,24
+flip,0.1,42 m,network,4000,1.0,0.0,1.0,0.498,24
+flip,0.1,42 m,network,8000,1.0,0.0,1.0,0.4979,24
+flip,0.1,42 m,network,16000,1.0,0.0,1.0,0.4978,24
+flip,0.1,42 m,independent,500,0.9971,0.0,0.9583,0.4986,24
+flip,0.1,42 m,independent,1000,1.0,0.0,1.0,0.4999,24
+flip,0.1,42 m,independent,2000,1.0,0.0,1.0,0.4979,24
+flip,0.1,42 m,independent,4000,1.0,0.0,1.0,0.498,24
+flip,0.1,42 m,independent,8000,1.0,0.0,1.0,0.4979,24
+flip,0.1,42 m,independent,16000,1.0,0.0,1.0,0.4978,24
+flip,0.2,42 m,network,500,1.0,2.2083,0.125,0.4986,24
+flip,0.2,42 m,network,1000,1.0,2.4583,0.0,0.4999,24
+flip,0.2,42 m,network,2000,1.0,2.2917,0.0,0.4979,24
+flip,0.2,42 m,network,4000,1.0,2.2917,0.0,0.498,24
+flip,0.2,42 m,network,8000,1.0,2.25,0.0,0.4979,24
+flip,0.2,42 m,network,16000,1.0,2.25,0.0,0.4978,24
+flip,0.2,42 m,independent,500,0.9971,2.4167,0.0417,0.4986,24
+flip,0.2,42 m,independent,1000,1.0,2.4583,0.0,0.4999,24
+flip,0.2,42 m,independent,2000,1.0,2.2917,0.0,0.4979,24
+flip,0.2,42 m,independent,4000,1.0,2.2917,0.0,0.498,24
+flip,0.2,42 m,independent,8000,1.0,2.25,0.0,0.4979,24
+flip,0.2,42 m,independent,16000,1.0,2.25,0.0,0.4978,24
+shapes,crack,42 m,network,500,0.987,0.0,0.875,0.5,24
+shapes,crack,42 m,network,1000,1.0,0.0,1.0,0.5,24
+shapes,crack,42 m,network,2000,1.0,0.0,1.0,0.4988,24
+shapes,crack,42 m,network,4000,1.0,0.0,1.0,0.4984,24
+shapes,crack,42 m,network,8000,1.0,0.0,1.0,0.4985,24
+shapes,crack,42 m,network,16000,1.0,0.0,1.0,0.499,24
+shapes,crack,42 m,independent,500,0.9913,0.0,0.9167,0.5,24
+shapes,crack,42 m,independent,1000,1.0,0.0,1.0,0.5,24
+shapes,crack,42 m,independent,2000,1.0,0.0,1.0,0.4988,24
+shapes,crack,42 m,independent,4000,1.0,0.0,1.0,0.4984,24
+shapes,crack,42 m,independent,8000,1.0,0.0,1.0,0.4985,24
+shapes,crack,42 m,independent,16000,1.0,0.0,1.0,0.499,24
+shapes,crack,chamber mixed A,network,500,0.5903,4.875,0.2083,0.4965,24
+shapes,crack,chamber mixed A,network,1000,0.7093,1.0,0.5833,0.4984,24
+shapes,crack,chamber mixed A,network,2000,0.8502,0.375,0.5833,0.4991,24
+shapes,crack,chamber mixed A,network,4000,0.9868,0.125,0.875,0.4993,24
+shapes,crack,chamber mixed A,network,8000,0.9956,0.0417,0.9583,0.4986,24
+shapes,crack,chamber mixed A,network,16000,1.0,0.0,1.0,0.4985,24
+shapes,crack,chamber mixed A,independent,500,0.5815,4.7083,0.1667,0.4965,24
+shapes,crack,chamber mixed A,independent,1000,0.7004,1.0417,0.5417,0.4984,24
+shapes,crack,chamber mixed A,independent,2000,0.859,0.8333,0.5833,0.4991,24
+shapes,crack,chamber mixed A,independent,4000,0.9912,0.125,0.875,0.4993,24
+shapes,crack,chamber mixed A,independent,8000,0.9956,0.0417,0.9583,0.4986,24
+shapes,crack,chamber mixed A,independent,16000,1.0,0.0,1.0,0.4985,24
+shapes,disc,42 m,network,500,0.991,0.0,0.9167,0.5015,24
+shapes,disc,42 m,network,1000,1.0,0.0,1.0,0.5005,24
+shapes,disc,42 m,network,2000,1.0,0.0,1.0,0.4993,24
+shapes,disc,42 m,network,4000,1.0,0.0,1.0,0.4988,24
+shapes,disc,42 m,network,8000,1.0,0.0,1.0,0.4987,24
+shapes,disc,42 m,network,16000,1.0,0.0,1.0,0.4991,24
+shapes,disc,42 m,independent,500,0.982,0.0,0.875,0.5015,24
+shapes,disc,42 m,independent,1000,1.0,0.0,1.0,0.5005,24
+shapes,disc,42 m,independent,2000,1.0,0.0,1.0,0.4993,24
+shapes,disc,42 m,independent,4000,1.0,0.0,1.0,0.4988,24
+shapes,disc,42 m,independent,8000,1.0,0.0,1.0,0.4987,24
+shapes,disc,42 m,independent,16000,1.0,0.0,1.0,0.4991,24
+shapes,disc,chamber mixed A,network,500,0.7771,5.9167,0.3333,0.4965,24
+shapes,disc,chamber mixed A,network,1000,0.8886,2.2083,0.6667,0.4979,24
+shapes,disc,chamber mixed A,network,2000,0.9187,0.1667,0.7083,0.4989,24
+shapes,disc,chamber mixed A,network,4000,0.994,0.2083,0.875,0.4988,24
+shapes,disc,chamber mixed A,network,8000,0.997,0.0417,0.9167,0.4984,24
+shapes,disc,chamber mixed A,network,16000,1.0,0.0,1.0,0.4983,24
+shapes,disc,chamber mixed A,independent,500,0.6898,6.1667,0.2083,0.4965,24
+shapes,disc,chamber mixed A,independent,1000,0.7982,2.125,0.6667,0.4979,24
+shapes,disc,chamber mixed A,independent,2000,0.8765,0.1667,0.7917,0.4989,24
+shapes,disc,chamber mixed A,independent,4000,0.9789,0.0417,0.9167,0.4988,24
+shapes,disc,chamber mixed A,independent,8000,1.0,0.0,1.0,0.4984,24
+shapes,disc,chamber mixed A,independent,16000,1.0,0.0,1.0,0.4983,24
+shapes,frame corner,42 m,network,500,0.9964,0.0,0.9583,0.5015,24
+shapes,frame corner,42 m,network,1000,1.0,0.0,1.0,0.5005,24
+shapes,frame corner,42 m,network,2000,1.0,0.0,1.0,0.4993,24
+shapes,frame corner,42 m,network,4000,1.0,0.0,1.0,0.4988,24
+shapes,frame corner,42 m,network,8000,1.0,0.0,1.0,0.4987,24
+shapes,frame corner,42 m,network,16000,1.0,0.0,1.0,0.4991,24
+shapes,frame corner,42 m,independent,500,1.0,0.0,1.0,0.5015,24
+shapes,frame corner,42 m,independent,1000,1.0,0.0,1.0,0.5005,24
+shapes,frame corner,42 m,independent,2000,1.0,0.0,1.0,0.4993,24
+shapes,frame corner,42 m,independent,4000,1.0,0.0,1.0,0.4988,24
+shapes,frame corner,42 m,independent,8000,1.0,0.0,1.0,0.4987,24
+shapes,frame corner,42 m,independent,16000,1.0,0.0,1.0,0.4991,24
+shapes,frame corner,chamber mixed A,network,500,0.75,5.9167,0.3333,0.4965,24
+shapes,frame corner,chamber mixed A,network,1000,0.9139,2.25,0.625,0.4979,24
+shapes,frame corner,chamber mixed A,network,2000,0.9467,0.2083,0.75,0.4989,24
+shapes,frame corner,chamber mixed A,network,4000,0.9877,0.125,0.875,0.4988,24
+shapes,frame corner,chamber mixed A,network,8000,0.9918,0.0,0.9167,0.4984,24
+shapes,frame corner,chamber mixed A,network,16000,1.0,0.0,1.0,0.4983,24
+shapes,frame corner,chamber mixed A,independent,500,0.6926,5.875,0.0833,0.4965,24
+shapes,frame corner,chamber mixed A,independent,1000,0.7787,2.125,0.6667,0.4979,24
+shapes,frame corner,chamber mixed A,independent,2000,0.8443,0.25,0.75,0.4989,24
+shapes,frame corner,chamber mixed A,independent,4000,0.959,0.0833,0.875,0.4988,24
+shapes,frame corner,chamber mixed A,independent,8000,1.0,0.0,1.0,0.4984,24
+shapes,frame corner,chamber mixed A,independent,16000,1.0,0.0,1.0,0.4983,24
+size,12,chamber heat,network,500,0.7206,1.875,0.375,0.4977,24
+size,12,chamber heat,network,1000,0.9265,0.1667,0.7083,0.4974,24
+size,12,chamber heat,network,2000,0.9951,0.125,0.9167,0.4977,24
+size,12,chamber heat,network,4000,1.0,0.0,1.0,0.4971,24
+size,12,chamber heat,network,8000,1.0,0.0,1.0,0.4977,24
+size,12,chamber heat,network,16000,1.0,0.0,1.0,0.4972,24
+size,12,chamber heat,independent,500,0.5049,2.0417,0.2083,0.4977,24
+size,12,chamber heat,independent,1000,0.7843,0.2917,0.3333,0.4974,24
+size,12,chamber heat,independent,2000,0.9314,0.1667,0.75,0.4977,24
+size,12,chamber heat,independent,4000,1.0,0.0417,0.9583,0.4971,24
+size,12,chamber heat,independent,8000,1.0,0.0,1.0,0.4977,24
+size,12,chamber heat,independent,16000,1.0,0.0,1.0,0.4972,24
+size,16,chamber heat,network,500,0.5378,11.125,0.2083,0.4967,24
+size,16,chamber heat,network,1000,0.8429,1.5417,0.4167,0.4979,24
+size,16,chamber heat,network,2000,0.9335,0.3333,0.75,0.4978,24
+size,16,chamber heat,network,4000,1.0,0.0417,0.9583,0.4985,24
+size,16,chamber heat,network,8000,1.0,0.0,1.0,0.4984,24
+size,16,chamber heat,network,16000,1.0,0.0,1.0,0.4979,24
+size,16,chamber heat,independent,500,0.2961,9.2917,0.0,0.4967,24
+size,16,chamber heat,independent,1000,0.5136,2.3333,0.1667,0.4979,24
+size,16,chamber heat,independent,2000,0.7009,0.9167,0.3333,0.4978,24
+size,16,chamber heat,independent,4000,0.9366,0.2917,0.625,0.4985,24
+size,16,chamber heat,independent,8000,0.997,0.0417,0.9583,0.4984,24
+size,16,chamber heat,independent,16000,1.0,0.0,1.0,0.4979,24
+size,24,chamber heat,network,500,0.2024,34.0417,0.0,0.5002,24
+size,24,chamber heat,network,1000,0.5347,23.4583,0.1667,0.4994,24
+size,24,chamber heat,network,2000,0.7296,7.5,0.3333,0.4994,24
+size,24,chamber heat,network,4000,0.8278,3.2083,0.4167,0.4992,24
+size,24,chamber heat,network,8000,0.9502,0.25,0.7917,0.4993,24
+size,24,chamber heat,network,16000,1.0,0.0,1.0,0.4993,24
+size,24,chamber heat,independent,500,0.0831,24.8333,0.0,0.5002,24
+size,24,chamber heat,independent,1000,0.2432,20.2083,0.0,0.4994,24
+size,24,chamber heat,independent,2000,0.3595,7.625,0.0,0.4994,24
+size,24,chamber heat,independent,4000,0.5227,4.4167,0.1667,0.4992,24
+size,24,chamber heat,independent,8000,0.8822,0.6667,0.4583,0.4993,24
+size,24,chamber heat,independent,16000,1.0,0.0,1.0,0.4993,24
+size,8,chamber heat,network,500,0.9831,0.0417,0.875,0.4904,24
+size,8,chamber heat,network,1000,1.0,0.0,1.0,0.4906,24
+size,8,chamber heat,network,2000,1.0,0.0,1.0,0.4913,24
+size,8,chamber heat,network,4000,1.0,0.0,1.0,0.4931,24
+size,8,chamber heat,network,8000,1.0,0.0,1.0,0.493,24
+size,8,chamber heat,network,16000,1.0,0.0,1.0,0.4934,24
+size,8,chamber heat,independent,500,0.839,0.125,0.5833,0.4904,24
+size,8,chamber heat,independent,1000,1.0,0.0,1.0,0.4906,24
+size,8,chamber heat,independent,2000,1.0,0.0,1.0,0.4913,24
+size,8,chamber heat,independent,4000,1.0,0.0,1.0,0.4931,24
+size,8,chamber heat,independent,8000,1.0,0.0,1.0,0.493,24
+size,8,chamber heat,independent,16000,1.0,0.0,1.0,0.4934,24
+slow,500 m day,500 m day,network,500,0.1198,0.0833,0.0,0.4959,24
+slow,500 m day,500 m day,network,1000,0.3353,0.0833,0.2083,0.4974,24
+slow,500 m day,500 m day,network,2000,0.5958,0.0,0.375,0.4976,24
+slow,500 m day,500 m day,network,4000,0.8024,0.0417,0.625,0.4976,24
+slow,500 m day,500 m day,independent,500,0.018,0.125,0.0,0.4959,24
+slow,500 m day,500 m day,independent,1000,0.0269,0.1667,0.0,0.4974,24
+slow,500 m day,500 m day,independent,2000,0.0988,0.25,0.0,0.4976,24
+slow,500 m day,500 m day,independent,4000,0.3263,0.1667,0.0,0.4976,24
+slow,500 m night,500 m night,network,500,0.8427,16.7083,0.0833,0.499,24
+slow,500 m night,500 m night,network,1000,0.9822,0.125,0.7917,0.4981,24
+slow,500 m night,500 m night,network,2000,1.0,0.0,1.0,0.4978,24
+slow,500 m night,500 m night,network,4000,1.0,0.0,1.0,0.4978,24
+slow,500 m night,500 m night,independent,500,0.727,17.0833,0.0,0.499,24
+slow,500 m night,500 m night,independent,1000,0.9496,0.5833,0.2917,0.4981,24
+slow,500 m night,500 m night,independent,2000,1.0,0.0,1.0,0.4978,24
+slow,500 m night,500 m night,independent,4000,1.0,0.0,1.0,0.4978,24
+weights,beam 20% narrower,42 m,network,500,1.0,2.9583,0.0417,0.413,24
+weights,beam 20% narrower,42 m,network,1000,1.0,2.25,0.0,0.4136,24
+weights,beam 20% narrower,42 m,network,2000,1.0,2.875,0.0,0.4133,24
+weights,beam 20% narrower,42 m,network,4000,1.0,2.9167,0.0,0.413,24
+weights,beam 20% narrower,42 m,network,8000,1.0,3.2917,0.0417,0.413,24
+weights,beam 20% narrower,42 m,network,16000,1.0,3.4583,0.0417,0.413,24
+weights,beam 20% narrower,42 m,independent,500,1.0,3.3333,0.0417,0.413,24
+weights,beam 20% narrower,42 m,independent,1000,1.0,2.2917,0.0,0.4136,24
+weights,beam 20% narrower,42 m,independent,2000,1.0,2.875,0.0,0.4133,24
+weights,beam 20% narrower,42 m,independent,4000,1.0,2.9583,0.0,0.413,24
+weights,beam 20% narrower,42 m,independent,8000,1.0,3.2917,0.0417,0.413,24
+weights,beam 20% narrower,42 m,independent,16000,1.0,3.4583,0.0417,0.413,24
+weights,beam 20% wider,42 m,network,500,1.0,0.0,1.0,0.5561,24
+weights,beam 20% wider,42 m,network,1000,1.0,0.0,1.0,0.5571,24
+weights,beam 20% wider,42 m,network,2000,1.0,0.0,1.0,0.5567,24
+weights,beam 20% wider,42 m,network,4000,1.0,0.0,1.0,0.5562,24
+weights,beam 20% wider,42 m,network,8000,1.0,0.0,1.0,0.5562,24
+weights,beam 20% wider,42 m,network,16000,1.0,0.0,1.0,0.5562,24
+weights,beam 20% wider,42 m,independent,500,1.0,0.0417,0.9583,0.5561,24
+weights,beam 20% wider,42 m,independent,1000,1.0,0.0,1.0,0.5571,24
+weights,beam 20% wider,42 m,independent,2000,1.0,0.0,1.0,0.5567,24
+weights,beam 20% wider,42 m,independent,4000,1.0,0.0,1.0,0.5562,24
+weights,beam 20% wider,42 m,independent,8000,1.0,0.0,1.0,0.5562,24
+weights,beam 20% wider,42 m,independent,16000,1.0,0.0,1.0,0.5562,24
+weights,exact,42 m,network,500,1.0,0.0,1.0,0.498,24
+weights,exact,42 m,network,1000,1.0,0.0,1.0,0.4989,24
+weights,exact,42 m,network,2000,1.0,0.0,1.0,0.4985,24
+weights,exact,42 m,network,4000,1.0,0.0,1.0,0.4981,24
+weights,exact,42 m,network,8000,1.0,0.0,1.0,0.4981,24
+weights,exact,42 m,network,16000,1.0,0.0,1.0,0.4981,24
+weights,exact,42 m,independent,500,1.0,0.0,1.0,0.498,24
+weights,exact,42 m,independent,1000,1.0,0.0,1.0,0.4989,24
+weights,exact,42 m,independent,2000,1.0,0.0,1.0,0.4985,24
+weights,exact,42 m,independent,4000,1.0,0.0,1.0,0.4981,24
+weights,exact,42 m,independent,8000,1.0,0.0,1.0,0.4981,24
+weights,exact,42 m,independent,16000,1.0,0.0,1.0,0.4981,24
+weights,shifted 10%,42 m,network,500,1.0,0.0,1.0,0.4996,24
+weights,shifted 10%,42 m,network,1000,1.0,0.0,1.0,0.5006,24
+weights,shifted 10%,42 m,network,2000,1.0,0.0,1.0,0.5002,24
+weights,shifted 10%,42 m,network,4000,1.0,0.0,1.0,0.4998,24
+weights,shifted 10%,42 m,network,8000,1.0,0.0,1.0,0.4998,24
+weights,shifted 10%,42 m,network,16000,1.0,0.0,1.0,0.4998,24
+weights,shifted 10%,42 m,independent,500,1.0,0.0,1.0,0.4996,24
+weights,shifted 10%,42 m,independent,1000,1.0,0.0,1.0,0.5006,24
+weights,shifted 10%,42 m,independent,2000,1.0,0.0,1.0,0.5002,24
+weights,shifted 10%,42 m,independent,4000,1.0,0.0,1.0,0.4998,24
+weights,shifted 10%,42 m,independent,8000,1.0,0.0,1.0,0.4998,24
+weights,shifted 10%,42 m,independent,16000,1.0,0.0,1.0,0.4998,24
+weights,shifted 20%,42 m,network,500,1.0,0.0833,0.9167,0.5047,24
+weights,shifted 20%,42 m,network,1000,1.0,0.0,1.0,0.5057,24
+weights,shifted 20%,42 m,network,2000,1.0,0.0,1.0,0.5053,24
+weights,shifted 20%,42 m,network,4000,1.0,0.0,1.0,0.5048,24
+weights,shifted 20%,42 m,network,8000,1.0,0.0,1.0,0.5049,24
+weights,shifted 20%,42 m,network,16000,1.0,0.0,1.0,0.5049,24
+weights,shifted 20%,42 m,independent,500,1.0,0.1667,0.8333,0.5047,24
+weights,shifted 20%,42 m,independent,1000,1.0,0.0,1.0,0.5057,24
+weights,shifted 20%,42 m,independent,2000,1.0,0.0,1.0,0.5053,24
+weights,shifted 20%,42 m,independent,4000,1.0,0.0,1.0,0.5048,24
+weights,shifted 20%,42 m,independent,8000,1.0,0.0,1.0,0.5049,24
+weights,shifted 20%,42 m,independent,16000,1.0,0.0,1.0,0.5049,24

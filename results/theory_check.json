@@ -1,0 +1,128 @@
+{
+ "same_field_power_gap": 0.0,
+ "patterns": {
+  "equal flips 0.1 dB": {
+   "loss_db": 0.100739900405723,
+   "worst_over_limit": 0.0686789173290912,
+   "sum_over_limit": 0.9998057802009331
+  },
+  "weighted flips 0.1 dB": {
+   "loss_db": 0.09766384696981309,
+   "worst_over_limit": 0.4608422468423303,
+   "sum_over_limit": 0.9936506305579249
+  },
+  "small random phases 0.1 dB": {
+   "loss_db": 0.09955129221381302,
+   "worst_over_limit": 0.0012424051029924956,
+   "sum_over_limit": 0.01128037864521014
+  },
+  "two-level phases 0.1 dB": {
+   "loss_db": 0.09954442977516686,
+   "worst_over_limit": 1.191988088488265e-05,
+   "sum_over_limit": 0.0001038547294563547
+  },
+  "equal flips 0.5 dB": {
+   "loss_db": 0.49453418117894143,
+   "worst_over_limit": 0.11534419199136804,
+   "sum_over_limit": 0.9998425331418426
+  },
+  "weighted flips 0.5 dB": {
+   "loss_db": 0.49912085096632475,
+   "worst_over_limit": 0.7646148826327912,
+   "sum_over_limit": 0.9679757437422295
+  },
+  "small random phases 0.5 dB": {
+   "loss_db": 0.49781857198893953,
+   "worst_over_limit": 0.006133258118496891,
+   "sum_over_limit": 0.054246008505317585
+  },
+  "two-level phases 0.5 dB": {
+   "loss_db": 0.497734225935546,
+   "worst_over_limit": 5.9735673295603654e-05,
+   "sum_over_limit": 0.0005156893863217246
+  },
+  "equal flips 1.0 dB": {
+   "loss_db": 0.9924787039483057,
+   "worst_over_limit": 0.10391874176394195,
+   "sum_over_limit": 0.9997956577387748
+  },
+  "weighted flips 1.0 dB": {
+   "loss_db": 1.0038700334693254,
+   "worst_over_limit": 0.5430515837508673,
+   "sum_over_limit": 0.9369186133281129
+  },
+  "small random phases 1.0 dB": {
+   "loss_db": 0.9929613643824582,
+   "worst_over_limit": 0.011113279636060005,
+   "sum_over_limit": 0.10227769591561513
+  },
+  "two-level phases 1.0 dB": {
+   "loss_db": 0.9950194786704893,
+   "worst_over_limit": 0.00013028193667794316,
+   "sum_over_limit": 0.001130510983128346
+  },
+  "equal flips 2.0 dB": {
+   "loss_db": 1.9912568667978139,
+   "worst_over_limit": 0.11170905918328848,
+   "sum_over_limit": 0.9998214330743643
+  },
+  "weighted flips 2.0 dB": {
+   "loss_db": 1.9835163272311482,
+   "worst_over_limit": 0.3066890529802898,
+   "sum_over_limit": 0.9046845033765206
+  },
+  "small random phases 2.0 dB": {
+   "loss_db": 1.9892969039696784,
+   "worst_over_limit": 0.021429757057242118,
+   "sum_over_limit": 0.18432842047968323
+  },
+  "two-level phases 2.0 dB": {
+   "loss_db": 1.9888006395131335,
+   "worst_over_limit": 0.000292232202327487,
+   "sum_over_limit": 0.0025275592382541013
+  },
+  "half flipped (Hadamard-like)": {
+   "loss_db": 23.619856631887632,
+   "worst_over_limit": 0.11393160629679192,
+   "sum_over_limit": 0.9998329873334628
+  }
+ },
+ "squared_error_over_limit": [
+  {
+   "side": 16,
+   "loss_db": 0.5,
+   "tests": 2000,
+   "ratio": 1.226384531939579
+  },
+  {
+   "side": 16,
+   "loss_db": 0.5,
+   "tests": 8000,
+   "ratio": 1.109549345138959
+  },
+  {
+   "side": 16,
+   "loss_db": 0.1,
+   "tests": 8000,
+   "ratio": 1.0930669815007477
+  },
+  {
+   "side": 16,
+   "loss_db": 1.0,
+   "tests": 4000,
+   "ratio": 1.1206444604924597
+  },
+  {
+   "side": 8,
+   "loss_db": 0.5,
+   "tests": 2000,
+   "ratio": 1.1129802851346458
+  },
+  {
+   "side": 24,
+   "loss_db": 0.5,
+   "tests": 8000,
+   "ratio": 1.169957165747101
+  }
+ ]
+}

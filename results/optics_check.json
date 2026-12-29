@@ -1,0 +1,10 @@
+{
+ "collimator_waist_mm": 1.5574668415664221,
+ "beam_radius_on_panel_mm": 158.39191898578667,
+ "link_efficiency_db": -4.379653630684398,
+ "power_error_db_rms": 0.0009868675723190962,
+ "power_error_percent_max": 0.05362996569853181,
+ "weight_ratio_min": 0.9965086381114493,
+ "weight_ratio_max": 1.0028904906999592,
+ "cases": 24
+}
